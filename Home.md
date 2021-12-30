@@ -6,7 +6,7 @@ For now the wiki is used to store unordered notes...
 
 Prepare:
 1. checkout the `master` branch
-1. update the version number in `package.json` and `service-worker.js`
+1. update the version number in `package.json`, `service-worker.js` and `src/applauncher.js`
 1. commit and push (`master` branch): this will trigger a CI build and publish to `demo/trunk`
 
 Check the build and publish:
@@ -16,5 +16,5 @@ Check the build and publish:
 
 Post steps:
 1. checkout the `master` branch
-1. update the version number in `package.json` and `service-worker.js`
+1. update the version number in `package.json`, `service-worker.js` and `src/applauncher.js`
 1. commit and push (`master` branch)
