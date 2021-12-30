@@ -3,18 +3,19 @@ Welcome to the dwv-jqmobile wiki!
 For now the wiki is used to store unordered notes...
 
 ## Release
+These are the steps needed to create a release.
 
-Prepare:
+### :construction: Prepare
 1. checkout the `master` branch
 1. update the version number in `package.json`, `service-worker.js` and `src/applauncher.js`
-1. commit and push (`master` branch): this will trigger a CI build and publish to `demo/trunk`
+1. commit and push to `master`
 
-Check the build and publish:
-1. check that the CI build is ok
-1. create a github release with a tag equal to the version: this will trigger a CI build and publish to `demo/stable`
-1. add a zip of the 'demo/stable' folder of the `gh-pages` branch to the release assets
+### :rocket: Create build and publish
+1. create the github release (this will trigger the CI and create the stable build on the `gh-pages` branch)
+1. checkout the `gh-pages` branch
+1. zip the the `demo/stable` folder and add it to the release assets
 
-Post steps:
+### :construction: Post steps
 1. checkout the `master` branch
 1. update the version number in `package.json`, `service-worker.js` and `src/applauncher.js`
-1. commit and push (`master` branch)
+1. commit and push to `master`
